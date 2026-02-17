@@ -1,0 +1,2 @@
+# InitialSample
+Practice Purpose.
